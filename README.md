@@ -57,8 +57,9 @@ Each task corresponds to one neural network component.
 #### **Task 6: Parameter Update (Gradient Descent)**
 - **Function:** `update_params(W, theta, dW, dTheta, lr)`
 - **Goal:** Update weights and biases:
-  ```python
-  ```
+```python
+# Write your code here
+```
 - Can be in-place or return new arrays.
 
 📌 Each task includes expected outputs and mini-tests inside the notebook — use them to verify your results.
