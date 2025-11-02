@@ -147,41 +147,12 @@ After your model works:
 
 ---
 
-## 🧮 Grading Rubric
-
-| Criteria | Description | Weight |
-|-----------|--------------|--------|
-| **Correctness** | Output and gradient calculations are correct | 40% |
-| **Code Quality** | Clean, vectorized, readable code | 20% |
-| **Training Success** | Model trains properly and beats baseline | 20% |
-| **Leaderboard Performance** | Accuracy relative to peers | 20% |
-
----
-
-## ⚠️ Common Mistakes
-
-- Shape mismatch (especially after pooling or flattening)
-- Incorrect gradient computation (`dW = x @ dY.T` ❌ should be `x.T @ dY`)
-- Missing normalization in MSE gradient (`/ N`)
-- Forgetting to reuse masks for pooling backward
-- Bias broadcasting errors in `xW + b`
-
----
-
 ## 🧭 Recommended Workflow
 1. Finish and test all 6 tasks in **`basic_section1.ipynb`**.
 2. Copy the correct code into **`basic_section2.ipynb`**.
-3. Implement missing parts of **Block 2** and **backward()**.
-4. Train using `train_eval()` and check validation accuracy.
-5. Fine-tune parameters until your model outperforms the baseline.
-6. Submit your notebook and model for the leaderboard competition.
-
----
-
-## 📜 Academic Integrity
-- All code must be implemented **by yourself** using **NumPy**.
-- Discussion is allowed, but **code sharing is strictly forbidden**.
-- Submissions will be checked for similarity and plagiarism.
+3. Train using `train_eval()` and check validation accuracy.
+4. Fine-tune parameters until your model outperforms the baseline.
+5. Submit your notebook and model for the leaderboard competition.
 
 ---
 
