@@ -135,10 +135,9 @@ After your model works:
 ## 🧭 Recommended Workflow
 1. Finish and test all 6 tasks in **`basic_section1.ipynb`**.  
 2. Copy the correct code into **`basic_section2.ipynb`**.  
-3. Implement missing parts of **Block 2** and **backward()**.  
-4. Train using `train_eval()` and check validation accuracy.  
-5. Fine-tune parameters until your model outperforms the baseline.  
-6. Submit your notebook and model for the leaderboard competition.
+3. Train using `train_eval()` and check validation accuracy.  
+4. Fine-tune parameters until your model outperforms the baseline.  
+5. Submit your notebook and model for the leaderboard competition.
 
 ---
 
