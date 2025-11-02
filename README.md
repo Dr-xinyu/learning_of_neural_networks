@@ -58,8 +58,7 @@ Each task corresponds to one neural network component.
 - **Function:** `update_params(W, theta, dW, dTheta, lr)`
 - **Goal:** Update weights and biases:
   ```python
-  W = W - lr * dW
-  theta = theta - lr * dTheta
+# Write your code here
   ```
 - Can be in-place or return new arrays.
 
